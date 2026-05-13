@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="lo" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    
+    <!-- ==========================================
+         SEO META TAGS
+         ========================================== -->
+    <title>ຫວຍລາວ ອັບເດດຜົນຫວຍລາວລ່າສຸດ ກວດຫວຍລາວອອນລາຍ ມື້ນີ້</title>
+    <meta name="description" content="ລວມຜົນຫວຍລາວລ່າສຸດ ກວດຫວຍລາວ ສະຖິຕິຫວຍ ແນະນຳເລກເດັດ ອັບເດດໄວ ຮອງຮັບມືຖື ແລະ SEO ທີ່ແຂງແຮງທີ່ສຸດ. ເບິ່ງຖ່າຍທອດຫວຍລາວ ແລະ ຫວຍລາວ VIP ໄດ້ທີ່ນີ້.">
+    <meta name="keywords" content="ຫວຍລາວ, ຜົນຫວຍລາວ, ກວດຫວຍລາວ, ເລກຫວຍລາວ, ຫວຍລາວມື້ນີ້, ຫວຍລາວອອນລາຍ, ຖ່າຍທອດຫວຍລາວ, ສະຖິຕິຫວຍລາວ, ຫວຍລາວ VIP, ຫວຍລາວຍ້ອນຫຼັງ, ຫວຍລາວລ່າສຸດ">
+    <meta name="author" content="Lao Lottery Live">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://example.com/ຫວຍລາວ">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com/ຫວຍລາວ">
+    <meta property="og:title" content="ຫວຍລາວ ອັບເດດຜົນຫວຍລາວລ່າສຸດ ກວດຫວຍລາວອອນລາຍ">
+    <meta property="og:description" content="ລວມຜົນຫວຍລາວລ່າສຸດ ກວດຫວຍລາວ ສະຖິຕິຫວຍ ແນະນຳເລກເດັດ ອັບເດດໄວທີ່ສຸດ.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&q=80&w=1200&h=630">
+    <meta property="og:locale" content="lo_LA">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://example.com/ຫວຍລາວ">
+    <meta property="twitter:title" content="ຫວຍລາວ ອັບເດດຜົນຫວຍລາວລ່າສຸດ">
+    <meta property="twitter:description" content="ກວດຜົນຫວຍລາວລ່າສຸດ ແລະ ເບິ່ງສະຖິຕິຫວຍລາວຍ້ອນຫຼັງ.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&q=80&w=1200&h=630">
+
+    <!-- Preconnect & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (For Rapid UI Development & Optimization) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Lao"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0a0a0a',
+                            red: '#8b0000',
+                            redlight: '#b22222',
+                            gold: '#ffd700',
+                            golddark: '#b8860b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- ==========================================
+         CUSTOM CSS (Animations, Glassmorphism, etc.)
+         ========================================== -->
+    <style>
+        :root {
+            --glass-bg: rgba(20, 20, 20, 0.6);
+            --glass-border: rgba(255, 215, 0, 0.2);
+        }
+
+        body {
+            font-family: 'Noto Sans Lao', sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphism Classes */
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .glass-card {
+            background: linear-gradient(135deg, rgba(139, 0, 0, 0.4) 0%, rgba(20, 20, 20, 0.8) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 215, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.1);
+            border-color: rgba(255, 215, 0, 0.4);
+        }
+
+        /* Gold Text Gradient */
+        .text-gold-gradient {
+            background: linear-gradient(to right, #ffd700, #fff8dc, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* News Ticker Animation */
+        .ticker-wrap {
+            width: 100%;
+            overflow: hidden;
+            background-color: #8b0000;
+            padding-left: 100%;
+            box-sizing: content-box;
+        }
+        .ticker {
+            display: inline-block;
+            white-space: nowrap;
+            padding-right: 100%;
+            box-sizing: content-box;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-name: ticker;
+            animation-duration: 30s;
+        }
+        @keyframes ticker {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-100%, 0, 0); }
+        }
+
+        /* Pulse Animation for Live Status */
+        .live-pulse {
+            animation: pulse-red 2s infinite;
+        }
+        @keyframes pulse-red {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(255, 0, 0, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
+        }
+
+        /* Floating Animation */
+        .float-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #8b0000; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #ffd700; }
+
+        /* Accordion transitions */
+        .faq-content {
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+            max-height: 0;
+            overflow: hidden;
+        }
+        .faq-content.open {
+            max-height: 500px; /* arbitrary large height */
+        }
+    </style>
+
+    <!-- ==========================================
+         JSON-LD STRUCTURED DATA (SEO)
+         ========================================== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "NewsMediaOrganization",
+          "@id": "https://example.com/#organization",
+          "name": "ຫວຍລາວ Live",
+          "url": "https://example.com/ຫວຍລາວ",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://example.com/logo.png"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://example.com/#website",
+          "url": "https://example.com/ຫວຍລາວ",
+          "name": "ຫວຍລາວ ອັບເດດຜົນຫວຍລາວລ່າສຸດ",
+          "publisher": {
+            "@id": "https://example.com/#organization"
+          },
+          "inLanguage": "lo-LA"
+        },
+        {
+          "@type": "Article",
+          "@id": "https://example.com/ຫວຍລາວ#article",
+          "headline": "ຫວຍລາວ ອັບເດດຜົນຫວຍລາວລ່າສຸດ ກວດຫວຍລາວອອນລາຍ",
+          "description": "ລວມຜົນຫວຍລາວລ່າສຸດ ກວດຫວຍລາວ ສະຖິຕິຫວຍ ແນະນຳເລກເດັດ ອັບເດດໄວ ຮອງຮັບມືຖື.",
+          "image": "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&q=80&w=1200&h=630",
+          "author": {
+            "@type": "Organization",
+            "name": "ທີມງານ ຫວຍລາວ Live"
+          },
+          "publisher": {
+            "@id": "https://example.com/#organization"
+          },
+          "datePublished": "2026-05-13T08:00:00+07:00",
+          "dateModified": "2026-05-13T08:54:00+07:00",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://example.com/ຫວຍລາວ"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "ຫວຍລາວອອກມື້ໃດແດ່?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ຫວຍລາວ (ຫວຍພັດທະນາ) ອອກລາງວັນ 3 ມື້ຕໍ່ອາທິດ ຄື: ວັນຈັນ, ວັນພຸດ ແລະ ວັນສຸກ ເວລາ 20:30 ໂມງ."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ສາມາດກວດຫວຍລາວໄດ້ຢູ່ໃສ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ທ່ານສາມາດກວດຜົນຫວຍລາວລ່າສຸດ, ຫວຍລາວມື້ນີ້ ແລະ ເບິ່ງຖ່າຍທອດສົດໄດ້ທີ່ເວັບໄຊທ໌ຂອງພວກເຮົາອັບເດດໄວທີ່ສຸດ."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ເລກຫວຍລາວມີຈັກໂຕ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ການອອກລາງວັນຫວຍລາວຈະມີເລກ 6 ໂຕ, ແຕ່ທີ່ນິຍົມຫຼິ້ນກັນຫຼາຍແມ່ນ ເລກ 4 ໂຕ, ເລກ 3 ໂຕ ແລະ ເລກ 2 ໂຕ."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "ໜ້າຫຼັກ",
+              "item": "https://example.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "ຫວຍລາວ",
+              "item": "https://example.com/ຫວຍລາວ"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="bg-brand-dark antialiased">
+
+    <!-- ==========================================
+         BREAKING NEWS TICKER (SEO Keyword Rich)
+         ========================================== -->
+    <div class="ticker-wrap border-b border-brand-gold/30 text-sm font-medium py-2">
+        <div class="ticker text-white">
+            <span class="mr-8">🔥 <b>ຂ່າວດ່ວນ:</b> ອັບເດດຜົນຫວຍລາວມື້ນີ້ ໄວທີ່ສຸດ!</span>
+            <span class="mr-8">⭐️ ກວດຫວຍລາວລ່າສຸດ ພ້ອມສະຖິຕິຫວຍລາວຍ້ອນຫຼັງ</span>
+            <span class="mr-8">🎯 ແນະນຳເລກເດັດ ຫວຍລາວ VIP ປະຈຳງວດນີ້</span>
+            <span class="mr-8">📺 ຖ່າຍທອດສົດຫວຍລາວ ເວລາ 20:30 ທຸກວັນຈັນ, ພຸດ, ສຸກ</span>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         STICKY HEADER & NAVIGATION
+         ========================================== -->
+    <header class="sticky top-0 z-50 glass w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold text-brand-gold flex items-center gap-2" title="ຫວຍລາວ">
+                        <svg class="w-8 h-8 text-brand-redlight" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path></svg>
+                        <span class="text-gold-gradient tracking-wider">ຫວຍລາວ<span class="text-white text-sm ml-1 font-normal">.com</span></span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-white hover:text-brand-gold transition duration-300">ໜ້າຫຼັກ</a>
+                    <a href="#results" class="text-white hover:text-brand-gold transition duration-300">ຜົນຫວຍລາວ</a>
+                    <a href="#stats" class="text-white hover:text-brand-gold transition duration-300">ສະຖິຕິຫວຍລາວ</a>
+                    <a href="#predictions" class="text-white hover:text-brand-gold transition duration-300">ເລກເດັດ</a>
+                    <a href="#article" class="text-white hover:text-brand-gold transition duration-300">ບົດຄວາມ SEO</a>
+                </nav>
+                <!-- CTA Button -->
+                <div class="hidden md:flex">
+                    <a href="#results" class="bg-gradient-to-r from-brand-red to-brand-redlight text-white px-6 py-2 rounded-full font-bold shadow-lg hover:shadow-brand-red/50 transition duration-300 border border-brand-gold/30">
+                        ກວດຫວຍລາວ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         MAIN CONTENT START
+         ========================================== -->
+    <main>
+        
+        <!-- HERO SECTION -->
+        <section id="home" class="relative pt-20 pb-32 overflow-hidden">
+            <!-- Background Elements -->
+            <div class="absolute inset-0 z-0">
+                <div class="absolute top-0 left-1/4 w-96 h-96 bg-brand-red rounded-full mix-blend-multiply filter blur-3xl opacity-20 float-anim"></div>
+                <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-brand-gold rounded-full mix-blend-multiply filter blur-3xl opacity-10 float-anim" style="animation-delay: 2s;"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-red/20 border border-brand-red/50 text-brand-gold mb-6 text-sm font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-red-500 live-pulse"></span>
+                    ອັບເດດຜົນຫວຍລາວລ່າສຸດ
+                </div>
+                
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight mb-6 leading-tight">
+                    <span class="text-gold-gradient">ຫວຍລາວ</span> ຜົນຫວຍລາວລ່າສຸດ<br/>
+                    <span class="text-3xl md:text-5xl mt-2 block">ກວດຫວຍລາວມື້ນີ້ ອັບເດດໄວທີ່ສຸດ</span>
+                </h1>
+                
+                <p class="mt-4 text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-10">
+                    ຍິນດີຕ້ອນຮັບສູ່ເວັບໄຊທ໌ກວດ <strong>ຜົນຫວຍລາວ</strong> ອັນດັບ 1. ເຮົາລວບລວມທັງ <strong>ຫວຍລາວມື້ນີ້</strong>, ສະຖິຕິຫວຍລາວຍ້ອນຫຼັງ, ແລະ ແນວທາງເລກເດັດ <strong>ຫວຍລາວ VIP</strong> ຮອງຮັບການເບິ່ງຜ່ານມືຖືຢ່າງສົມບູນແບບ.
+                </p>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#results" class="bg-brand-gold text-brand-dark px-8 py-4 rounded-full font-bold text-lg hover:bg-yellow-400 transition duration-300 shadow-[0_0_20px_rgba(255,215,0,0.4)]">
+                        ກວດຜົນຫວຍລາວລ່າສຸດ
+                    </a>
+                    <a href="#stats" class="glass text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition duration-300">
+                        ເບິ່ງສະຖິຕິຫວຍລາວ
+                    </a>
+                </div>
+
+                <!-- Glassmorphism Live Result Card -->
+                <div class="mt-16 max-w-4xl mx-auto glass-card rounded-3xl p-6 md:p-10">
+                    <h2 class="text-2xl font-bold text-brand-gold mb-6 text-center">ຜົນຫວຍລາວ ງວດລ່າສຸດ</h2>
+                    <p class="text-gray-400 mb-8 text-center" id="draw-date">ວັນພຸດ, 13 ພຶດສະພາ 2026</p>
+                    
+                    <div class="flex justify-center items-center gap-2 md:gap-6 mb-8">
+                        <!-- Lottery Numbers -->
+                        <div class="w-12 h-16 md:w-20 md:h-24 bg-gradient-to-b from-brand-red to-brand-dark border-2 border-brand-gold rounded-xl flex items-center justify-center text-3xl md:text-5xl font-bold text-white shadow-lg">8</div>
+                        <div class="w-12 h-16 md:w-20 md:h-24 bg-gradient-to-b from-brand-red to-brand-dark border-2 border-brand-gold rounded-xl flex items-center justify-center text-3xl md:text-5xl font-bold text-white shadow-lg">4</div>
+                        <div class="w-12 h-16 md:w-20 md:h-24 bg-gradient-to-b from-brand-red to-brand-dark border-2 border-brand-gold rounded-xl flex items-center justify-center text-3xl md:text-5xl font-bold text-white shadow-lg">2</div>
+                        <div class="w-12 h-16 md:w-20 md:h-24 bg-gradient-to-b from-brand-red to-brand-dark border-2 border-brand-gold rounded-xl flex items-center justify-center text-3xl md:text-5xl font-bold text-white shadow-lg">9</div>
+                        <div class="w-12 h-16 md:w-20 md:h-24 bg-gradient-to-b from-brand-red to-brand-dark border-2 border-brand-gold rounded-xl flex items-center justify-center text-3xl md:text-5xl font-bold text-white shadow-lg">1</div>
+                        <div class="w-12 h-16 md:w-20 md:h-24 bg-gradient-to-b from-brand-red to-brand-dark border-2 border-brand-gold rounded-xl flex items-center justify-center text-3xl md:text-5xl font-bold text-white shadow-lg">5</div>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                        <div class="bg-black/30 p-4 rounded-lg border border-white/10">
+                            <h3 class="text-sm text-gray-400">ເລກ 4 ໂຕ</h3>
+                            <p class="text-xl font-bold text-brand-gold mt-1">2915</p>
+                        </div>
+                        <div class="bg-black/30 p-4 rounded-lg border border-white/10">
+                            <h3 class="text-sm text-gray-400">ເລກ 3 ໂຕ</h3>
+                            <p class="text-xl font-bold text-brand-gold mt-1">915</p>
+                        </div>
+                        <div class="bg-black/30 p-4 rounded-lg border border-white/10">
+                            <h3 class="text-sm text-gray-400">ເລກ 2 ໂຕ</h3>
+                            <p class="text-xl font-bold text-brand-gold mt-1">15</p>
+                        </div>
+                        <div class="bg-black/30 p-4 rounded-lg border border-white/10">
+                            <h3 class="text-sm text-gray-400">ນາມສັດ</h3>
+                            <p class="text-xl font-bold text-brand-gold mt-1">ໜູ (15)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LATEST RESULTS SECTION -->
+        <section id="results" class="py-20 bg-[#0d0d0d] relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">ກວດ <span class="text-brand-gold">ຫວຍລາວ</span> ຍ້ອນຫຼັງ</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">ຮວບຮວມຜົນຫວຍລາວງວດທີ່ຜ່ານມາ ອັບເດດຄົບຖ້ວນທຸກງວດ ເພື່ອໃຫ້ທ່ານສາມາດກວດຫວຍລາວໄດ້ຢ່າງຊັດເຈນ.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Result Card 1 -->
+                    <div class="glass-card p-6 rounded-2xl">
+                        <div class="flex justify-between items-center mb-4 border-b border-white/10 pb-4">
+                            <span class="text-brand-gold font-bold">ຫວຍລາວ ວັນຈັນ</span>
+                            <span class="text-sm text-gray-400">11 ພຶດສະພາ 2026</span>
+                        </div>
+                        <div class="text-center mb-6">
+                            <p class="text-sm text-gray-400 mb-1">ເລກ 6 ໂຕ</p>
+                            <p class="text-3xl font-bold text-white tracking-[0.2em]">431892</p>
+                        </div>
+                        <div class="flex justify-between text-center bg-black/40 rounded-lg p-3">
+                            <div><p class="text-xs text-gray-500">4 ໂຕ</p><p class="font-bold text-brand-gold">1892</p></div>
+                            <div><p class="text-xs text-gray-500">3 ໂຕ</p><p class="font-bold text-brand-gold">892</p></div>
+                            <div><p class="text-xs text-gray-500">2 ໂຕ</p><p class="font-bold text-brand-gold">92</p></div>
+                        </div>
+                    </div>
+
+                    <!-- Result Card 2 -->
+                    <div class="glass-card p-6 rounded-2xl">
+                        <div class="flex justify-between items-center mb-4 border-b border-white/10 pb-4">
+                            <span class="text-brand-gold font-bold">ຫວຍລາວ ວັນສຸກ</span>
+                            <span class="text-sm text-gray-400">08 ພຶດສະພາ 2026</span>
+                        </div>
+                        <div class="text-center mb-6">
+                            <p class="text-sm text-gray-400 mb-1">ເລກ 6 ໂຕ</p>
+                            <p class="text-3xl font-bold text-white tracking-[0.2em]">775014</p>
+                        </div>
+                        <div class="flex justify-between text-center bg-black/40 rounded-lg p-3">
+                            <div><p class="text-xs text-gray-500">4 ໂຕ</p><p class="font-bold text-brand-gold">5014</p></div>
+                            <div><p class="text-xs text-gray-500">3 ໂຕ</p><p class="font-bold text-brand-gold">014</p></div>
+                            <div><p class="text-xs text-gray-500">2 ໂຕ</p><p class="font-bold text-brand-gold">14</p></div>
+                        </div>
+                    </div>
+
+                    <!-- Result Card 3 -->
+                    <div class="glass-card p-6 rounded-2xl">
+                        <div class="flex justify-between items-center mb-4 border-b border-white/10 pb-4">
+                            <span class="text-brand-gold font-bold">ຫວຍລາວ ວັນພຸດ</span>
+                            <span class="text-sm text-gray-400">06 ພຶດສະພາ 2026</span>
+                        </div>
+                        <div class="text-center mb-6">
+                            <p class="text-sm text-gray-400 mb-1">ເລກ 6 ໂຕ</p>
+                            <p class="text-3xl font-bold text-white tracking-[0.2em]">192837</p>
+                        </div>
+                        <div class="flex justify-between text-center bg-black/40 rounded-lg p-3">
+                            <div><p class="text-xs text-gray-500">4 ໂຕ</p><p class="font-bold text-brand-gold">2837</p></div>
+                            <div><p class="text-xs text-gray-500">3 ໂຕ</p><p class="font-bold text-brand-gold">837</p></div>
+                            <div><p class="text-xs text-gray-500">2 ໂຕ</p><p class="font-bold text-brand-gold">37</p></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-10">
+                    <button class="bg-transparent border-2 border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-black px-8 py-3 rounded-full font-bold transition duration-300">
+                        ເບິ່ງຜົນຫວຍລາວຍ້ອນຫຼັງທັງໝົດ
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREDICTIONS & RECOMMENDED NUMBERS -->
+        <section id="predictions" class="py-20 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-12 items-center">
+                    <div class="w-full lg:w-1/2">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">ແນວທາງ <span class="text-brand-redlight">ເລກເດັດ</span> ຫວຍລາວມື້ນີ້</h2>
+                        <p class="text-gray-300 mb-6 leading-relaxed text-lg">
+                            ສຳລັບໃຜທີ່ກຳລັງຊອກຫາ <strong>ເລກຫວຍລາວ</strong> ຫຼື ແນວທາງໃນການຊື້ຫວຍລາວງວດນີ້, ທີມງານຂອງພວກເຮົາໄດ້ວິເຄາະ <strong>ສະຖິຕິຫວຍລາວ</strong> ເພື່ອຄັດເລືອກເລກເດັດ ແລະ ຫວຍລາວ VIP ມາໃຫ້ທ່ານພິຈາລະນາ.
+                        </p>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center gap-3">
+                                <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span>ວິເຄາະຈາກສະຖິຕິຫວຍລາວຍ້ອນຫຼັງ 10 ປີ</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span>ເລກເດັ່ນ, ເລກຮອງ ອັບເດດທຸກມື້ຫວຍອອກ</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span>ເຂົ້າຮ່ວມກຸ່ມ ແບ່ງປັນແນວທາງຟຣີ</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="w-full lg:w-1/2">
+                        <div class="glass p-8 rounded-3xl border border-brand-red/30 relative overflow-hidden">
+                            <div class="absolute top-0 right-0 w-32 h-32 bg-brand-red rounded-bl-full opacity-20"></div>
+                            <h3 class="text-2xl font-bold text-center text-white mb-6 border-b border-white/10 pb-4">ເລກເດັ່ນ ງວດນີ້</h3>
+                            <div class="flex justify-center gap-6 mb-8">
+                                <div class="w-20 h-20 bg-brand-gold text-black rounded-full flex items-center justify-center text-4xl font-extrabold shadow-[0_0_15px_rgba(255,215,0,0.5)]">5</div>
+                                <div class="w-20 h-20 bg-brand-gold text-black rounded-full flex items-center justify-center text-4xl font-extrabold shadow-[0_0_15px_rgba(255,215,0,0.5)]">8</div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4 text-center">
+                                <div class="bg-black/50 p-4 rounded-xl">
+                                    <p class="text-gray-400 text-sm mb-2">ຈັບຄູ່ 2 ໂຕ</p>
+                                    <p class="text-xl font-bold text-white">52 - 58 - 84 - 89</p>
+                                </div>
+                                <div class="bg-black/50 p-4 rounded-xl">
+                                    <p class="text-gray-400 text-sm mb-2">ຈັບຄູ່ 3 ໂຕ</p>
+                                    <p class="text-xl font-bold text-white">158 - 952 - 484</p>
+                                </div>
+                            </div>
+                            <p class="text-xs text-center text-gray-500 mt-6">* ເປັນພຽງແນວທາງໃນການຕັດສິນໃຈ, ໂປດໃຊ້ວິຈາລະນະຍານ.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPREHENSIVE SEO ARTICLE SECTION -->
+        <section id="article" class="py-20 bg-[#080808]">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <article class="prose prose-invert prose-lg max-w-none">
+                    <header class="mb-10 text-center">
+                        <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6 leading-tight">
+                            ຄູ່ມືຄົບວົງຈອນ: ຮູ້ຈັກກັບ <span class="text-brand-gold">ຫວຍລາວ</span> ແລະ ວິທີການກວດຜົນ
+                        </h2>
+                        <p class="text-gray-400 text-lg">ບົດຄວາມ SEO ທີ່ຄອບຄຸມທຸກເລື່ອງກ່ຽວກັບຫວຍລາວ ຕັ້ງແຕ່ປະຫວັດ, ວິທີການຫຼິ້ນ, ຈົນເຖິງການເບິ່ງສະຖິຕິ.</p>
+                    </header>
+
+                    <div class="space-y-8 text-gray-300 leading-relaxed">
+                        <p>
+                            <strong>ຫວຍລາວ</strong> ຫຼື ທີ່ຄົນລາວມັກເອີ້ນກັນວ່າ "ຫວຍພັດທະນາ" (Lao Lottery) ແມ່ນສະຫຼາກກິນແບ່ງລັດຖະບານຂອງ ສປປ ລາວ ທີ່ໄດ້ຮັບຄວາມນິຍົມຢ່າງແພ່ຫຼາຍ ບໍ່ພຽງແຕ່ໃນປະເທດລາວເທົ່ານັ້ນ ແຕ່ຍັງລວມເຖິງປະເທດເພື່ອນບ້ານອີກດ້ວຍ. ຍ້ອນວ່າການອອກລາງວັນມີຄວາມຖີ່ຫຼາຍກວ່າຫວຍອື່ນໆ ຈຶ່ງເຮັດໃຫ້ <strong>ຜົນຫວຍລາວ</strong> ກາຍເປັນທີ່ຄົ້ນຫາ (Search) ຢ່າງຫຼວງຫຼາຍໃນແຕ່ລະອາທິດ. ມື້ນີ້ພວກເຮົາຈະມາເຈາະເລິກທຸກປະເດັນກ່ຽວກັບເລື່ອງນີ້ກັນ.
+                        </p>
+
+                        <h3 class="text-2xl font-bold text-brand-gold mt-10 mb-4">ຫວຍລາວ ອອກມື້ໃດແດ່ ແລະ ເວລາໃດ?</h3>
+                        <p>
+                            ຫຼາຍຄົນທີ່ຫາກໍ່ເລີ່ມສົນໃຈມັກຈະມີຄຳຖາມວ່າ <strong>ຫວຍລາວມື້ນີ້</strong> ອອກຫຼືບໍ່? ຕາມປົກກະຕິແລ້ວ ບໍລິສັດ ລັດວິສາຫະກິດຫວຍພັດທະນາ ຈະທຳການອອກລາງວັນ 3 ມື້ຕໍ່ອາທິດ ເຊິ່ງໄດ້ແກ່:
+                        </p>
+                        <ul class="list-disc pl-6 space-y-2 mb-6">
+                            <li><strong>ວັນຈັນ:</strong> ເວລາ 20:30 ໂມງ</li>
+                            <li><strong>ວັນພຸດ:</strong> ເວລາ 20:30 ໂມງ</li>
+                            <li><strong>ວັນສຸກ:</strong> ເວລາ 20:30 ໂມງ</li>
+                        </ul>
+                        <p>
+                            ທ່ານສາມາດຕິດຕາມ <strong>ຖ່າຍທອດຫວຍລາວ</strong> ສົດໆໄດ້ຜ່ານທາງສະຖານີໂທລະພາບແຫ່ງຊາດລາວ ຫຼື ຜ່ານເວັບໄຊທ໌ຂອງພວກເຮົາທີ່ຈະທຳການ <strong>ອັບເດດຜົນຫວຍລາວລ່າສຸດ</strong> ແບບ Real-time, ຮັບປະກັນວ່າທ່ານຈະໄດ້ຮູ້ຜົນກ່ອນໃຜ.
+                        </p>
+
+                        <h3 class="text-2xl font-bold text-brand-gold mt-10 mb-4">ວິທີ ກວດຫວຍລາວ ແລະ ຮູບແບບການອອກລາງວັນ</h3>
+                        <p>
+                            ການ <strong>ກວດຫວຍລາວ</strong> ນັ້ນແມ່ນງ່າຍດາຍຫຼາຍ. ການອອກລາງວັນຫຼັກໆຈະມີຕົວເລກທັງໝົດ 6 ໂຕ, ແຕ່ສຳລັບການຫຼິ້ນ <strong>ຫວຍລາວອອນລາຍ</strong> ຫຼື ຫວຍໃຕ້ດິນທົ່ວໄປ ມັກຈະນຳໃຊ້ພຽງ 4 ໂຕຫຼັງຂອງລາງວັນທີ 1 ມາເປັນເກນໃນການຕັດສິນ. ແບ່ງອອກເປັນ:
+                        </p>
+                        <ul class="list-disc pl-6 space-y-2 mb-6">
+                            <li><strong>ເລກ 4 ໂຕ:</strong> ກົງກັບ 4 ໂຕຫຼັງຂອງລາງວັນ</li>
+                            <li><strong>ເລກ 3 ໂຕ:</strong> ກົງກັບ 3 ໂຕຫຼັງຂອງລາງວັນ</li>
+                            <li><strong>ເລກ 2 ໂຕ:</strong> ກົງກັບ 2 ໂຕຫຼັງຂອງລາງວັນ</li>
+                            <li><strong>ນາມສັດ:</strong> ຫວຍລາວຍັງມີຄວາມເປັນເອກະລັກຄືການໃຊ້ຊື່ສັດແທນຕົວເລກ ຕັ້ງແຕ່ 00 ຫາ 99 ເຊິ່ງເອີ້ນວ່າ <strong>ເລກຫວຍລາວ</strong> ນາມສັດ.</li>
+                        </ul>
+
+                        <h3 class="text-2xl font-bold text-brand-gold mt-10 mb-4">ເປັນຫຍັງ ສະຖິຕິຫວຍລາວ ຈຶ່ງສຳຄັນ?</h3>
+                        <p>
+                            ນັກສ່ຽງໂຊກມືອາຊີບມັກຈະບໍ່ເພິ່ງພາແຕ່ດວງພຽງຢ່າງດຽວ. ການສຶກສາ <strong>ສະຖິຕິຫວຍລາວ</strong> ຫຼື <strong>ຫວຍລາວຍ້ອນຫຼັງ</strong> ເປັນເຕັກນິກໜຶ່ງທີ່ຊ່ວຍໃນການວິເຄາະຄວາມເປັນໄປໄດ້ຂອງຕົວເລກທີ່ຈະອອກໃນງວດຕໍ່ໄປ (<strong>ຫວຍລາວ VIP</strong>). ໂດຍການເບິ່ງວ່າເລກໃດອອກດຸ (ເລກຮ້ອນ) ແລະ ເລກໃດບໍ່ຄ່ອຍອອກ (ເລກເຢັນ), ຜູ້ຫຼິ້ນສາມາດນຳເອົາຂໍ້ມູນເຫຼົ່ານີ້ມາປະກອບການຕັດສິນໃຈຊື້ໄດ້ຢ່າງມີຫຼັກການ. ເວັບໄຊທ໌ຂອງພວກເຮົາໄດ້ລວບລວມຕາຕະລາງສະຖິຕິໄວ້ໃຫ້ທ່ານແລ້ວຄົບຖ້ວນ.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION (With Schema Markup represented in UI) -->
+        <section class="py-20 bg-brand-dark relative">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-white mb-4">ຄຳຖາມທີ່ພົບເລື້ອຍ (FAQ) ກ່ຽວກັບ <span class="text-brand-gold">ຫວຍລາວ</span></h2>
+                    <p class="text-gray-400">ຂໍ້ສົງໄສຕ່າງໆກ່ຽວກັບການກວດຜົນ ແລະ ການອອກລາງວັນ</p>
+                </div>
+
+                <div class="space-y-4" id="faq-accordion">
+                    <!-- FAQ Item 1 -->
+                    <div class="border border-white/10 rounded-xl overflow-hidden glass">
+                        <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center text-white hover:bg-white/5 transition-colors focus:outline-none">
+                            <span class="font-semibold text-lg">ຫວຍລາວອອກມື້ໃດແດ່?</span>
+                            <svg class="w-5 h-5 text-brand-gold transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-content bg-black/50 px-6">
+                            <p class="py-4 text-gray-300">ຫວຍລາວ (ຫວຍພັດທະນາ) ອອກລາງວັນ 3 ມື້ຕໍ່ອາທິດ ຄື: ວັນຈັນ, ວັນພຸດ ແລະ ວັນສຸກ ເວລາ 20:30 ໂມງ ຕາມເວລາປະເທດລາວ.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="border border-white/10 rounded-xl overflow-hidden glass">
+                        <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center text-white hover:bg-white/5 transition-colors focus:outline-none">
+                            <span class="font-semibold text-lg">ສາມາດກວດຫວຍລາວໄດ້ຢູ່ໃສ?</span>
+                            <svg class="w-5 h-5 text-brand-gold transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-content bg-black/50 px-6">
+                            <p class="py-4 text-gray-300">ທ່ານສາມາດກວດຜົນຫວຍລາວລ່າສຸດ, ຫວຍລາວມື້ນີ້ ແລະ ເບິ່ງຖ່າຍທອດສົດໄດ້ທີ່ເວັບໄຊທ໌ຂອງພວກເຮົາ ເຊິ່ງຈະອັບເດດຜົນໄວທີ່ສຸດທັນທີທີ່ຫວຍອອກສຳເລັດ.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="border border-white/10 rounded-xl overflow-hidden glass">
+                        <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center text-white hover:bg-white/5 transition-colors focus:outline-none">
+                            <span class="font-semibold text-lg">ເລກຫວຍລາວມີຈັກໂຕ?</span>
+                            <svg class="w-5 h-5 text-brand-gold transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-content bg-black/50 px-6">
+                            <p class="py-4 text-gray-300">ການອອກລາງວັນຫວຍລາວຈະມີເລກ 6 ໂຕ, ແຕ່ທີ່ນິຍົມຫຼິ້ນກັນຫຼາຍໃນລະບົບອອນລາຍ ແມ່ນການທາຍຜົນ ເລກ 4 ໂຕ, ເລກ 3 ໂຕ, ເລກ 2 ໂຕ ຂອງລາງວັນທີ 1.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         FOOTER (SEO Rich Links)
+         ========================================== -->
+    <footer class="bg-[#050505] border-t border-brand-red/30 pt-16 pb-24 md:pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="text-2xl font-bold text-brand-gold flex items-center gap-2 mb-4">
+                        <svg class="w-6 h-6 text-brand-redlight" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path></svg>
+                        <span class="text-white">ຫວຍລາວ<span class="text-brand-gold">Live</span></span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed max-w-sm">
+                        ເວັບໄຊທ໌ອັບເດດ <strong>ຜົນຫວຍລາວ</strong> ທີ່ໄວທີ່ສຸດ. ເຮົາໃຫ້ບໍລິການກວດຫວຍລາວມື້ນີ້, ສະຖິຕິຫວຍລາວຍ້ອນຫຼັງ, ແລະ ແນວທາງເລກເດັດ ຟຣີ ບໍ່ມີຄ່າໃຊ້ຈ່າຍ.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-4 border-b border-white/10 pb-2 inline-block">ເມນູຫຼັກ</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-brand-gold transition text-sm">ກວດຫວຍລາວລ່າສຸດ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-gold transition text-sm">ຫວຍລາວ VIP</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-gold transition text-sm">ສະຖິຕິຫວຍລາວ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-gold transition text-sm">ຖ່າຍທອດສົດຫວຍລາວ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 border-b border-white/10 pb-2 inline-block">ຄຳຄົ້ນຫາຍອດຮິດ</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-brand-gold transition text-sm">ຜົນຫວຍລາວມື້ນີ້</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-gold transition text-sm">ເລກຫວຍລາວ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-gold transition text-sm">ຫວຍລາວອອນລາຍ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-gold transition text-sm">ຕຳລາຝັນຫວຍລາວ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2026 ຫວຍລາວ Live. ສະຫງວນລິຂະສິດທຸກປະການ.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition">ຂໍ້ກຳນົດການນຳໃຊ້</a>
+                    <a href="#" class="hover:text-white transition">ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ</a>
+                    <a href="#" class="hover:text-white transition">ຕິດຕໍ່ພວກເຮົາ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         MOBILE BOTTOM NAVIGATION (Sticky)
+         ========================================== -->
+    <nav class="md:hidden fixed bottom-0 left-0 right-0 glass border-t border-white/10 z-50">
+        <div class="flex justify-around items-center h-16">
+            <a href="#home" class="flex flex-col items-center justify-center w-full h-full text-brand-gold">
+                <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                <span class="text-[10px] font-medium">ໜ້າຫຼັກ</span>
+            </a>
+            <a href="#results" class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-brand-gold transition">
+                <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                <span class="text-[10px] font-medium">ກວດຫວຍ</span>
+            </a>
+            <a href="#predictions" class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-brand-gold transition">
+                <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                <span class="text-[10px] font-medium">ສະຖິຕິ/ເລກເດັດ</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+         JAVASCRIPT LOGIC
+         ========================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // FAQ Accordion Logic
+            const faqButtons = document.querySelectorAll('.faq-btn');
+            
+            faqButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const content = button.nextElementSibling;
+                    const icon = button.querySelector('svg');
+                    
+                    // Close all other open FAQs
+                    document.querySelectorAll('.faq-content').forEach(item => {
+                        if (item !== content && item.classList.contains('open')) {
+                            item.classList.remove('open');
+                            item.previousElementSibling.querySelector('svg').style.transform = 'rotate(0deg)';
+                        }
+                    });
+
+                    // Toggle current FAQ
+                    if (content.classList.contains('open')) {
+                        content.classList.remove('open');
+                        icon.style.transform = 'rotate(0deg)';
+                    } else {
+                        content.classList.add('open');
+                        icon.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+
+            // Set current date dynamically for realistic UX
+            const dateElement = document.getElementById('draw-date');
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            // Simulate Lao date locale text simply
+            dateElement.textContent = "ອັບເດດລ່າສຸດ: ມື້ນີ້"; 
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
